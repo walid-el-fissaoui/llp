@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L7ATTA — ستريت وير مغربي</title>
+<meta name="description" content="L7ATTA, ماركة تيشورتات مغربية. تابعنا فالسوشيال ميديا.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Anton&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- decorative grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero">
+
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow glow-red"></div>
+        <div class="hero-glow glow-sand"></div>
+        <svg class="zellige" viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <pattern id="zPattern" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(0)">
+              <path d="M20 0 L40 20 L20 40 L0 20 Z" fill="none" stroke="currentColor" stroke-width="0.6"/>
+              <circle cx="20" cy="20" r="3" fill="none" stroke="currentColor" stroke-width="0.6"/>
+            </pattern>
+          </defs>
+          <rect width="200" height="200" fill="url(#zPattern)"/>
+        </svg>
+      </div>
+
+      <div class="hero-top">
+        <span class="wordmark-small">L7ATTA<sup>®</sup></span>
+        <span class="tagline-small">MADE IN MAROC</span>
+      </div>
+
+      <div class="hero-content">
+
+        <div class="stamp" aria-hidden="true">
+          <svg viewBox="0 0 220 220">
+            <defs>
+              <path id="stampCircle" d="M110,110 m-86,0 a86,86 0 1,1 172,0 a86,86 0 1,1 -172,0"/>
+            </defs>
+            <circle cx="110" cy="110" r="100" class="stamp-ring"/>
+            <circle cx="110" cy="110" r="72" class="stamp-ring thin"/>
+            <text class="stamp-text">
+              <textPath href="#stampCircle" startOffset="0%">
+                ★ L7ATTA ★ STREETWEAR ★ MAROC ★ تشوف غير الراقي ★
+              </textPath>
+            </text>
+            <text x="110" y="122" class="stamp-center">٧</text>
+          </svg>
+        </div>
+
+        <p class="eyebrow">كولكسيون 2026 ・ علامة مغربية أصيلة</p>
+
+        <h1 class="brand-wordmark">
+          <span class="word-line">L7</span><span class="word-line accent">ATTA</span>
+        </h1>
+
+        <p class="slogan">لبس بالثمن لي يناسبك، الستايل ديالك لي يعجبك.</p>
+
+        <p class="desc">
+          L7ATTA ماشي غير ماركة، هي نابعة من الشارع المغربي. تصاميم مصنوعة بحب،
+          مستوحاة من الهوية ديالنا. قريبا غادي يكون عندنا
+          الموقع كامل — حاليا تابع الصفحة باش ما يفوتك  حتى شي جديد.
+        </p>
+
+        <a href="#social" class="cta-btn">
+          <span>شوف السوشيال ميديا ديالنا</span>
+          <svg viewBox="0 0 24 24" class="cta-icon"><path d="M12 4v14m0 0l-6-6m6 6l6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <!-- ============ CAROUSEL ============ -->
+      <div class="carousel-wrap">
+        <div class="carousel" id="carousel">
+          <button class="car-arrow car-prev" id="prevBtn" aria-label="التيشيرت السابق">
+            <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="car-track" id="carTrack" role="list" aria-label="موديلات التيشورتات"></div>
+
+          <button class="car-arrow car-next" id="nextBtn" aria-label="التيشيرت التالي">
+            <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+
+        <div class="car-dots" id="carDots" role="tablist" aria-label="اختر اللون"></div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span></span>
+      </div>
+
+    </section>
+
+    <!-- ================= SOCIAL ================= -->
+    <section class="social" id="social">
+      <div class="social-inner">
+
+        <p class="eyebrow center">تواصل معانا</p>
+        <h2 class="social-title">تابعنا فالسوشيال ميديا<br><span class="accent">باش تبقى مطلع على الجديد</span></h2>
+        <p class="social-sub">كل التصاميم الجداد، والمفاجآت كاينة هنا.</p>
+
+        <div class="social-grid">
+
+          <a class="social-card ig" href="https://www.instagram.com/l7atta_officiel?igsh=MTdzeG43cm80dWJlcw==" target="_blank" rel="noopener noreferrer">
+            <div class="card-glow"></div>
+            <span class="social-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.06 1.96.24 2.43.42.6.23 1.06.5 1.5.95.45.44.72.9.95 1.5.18.47.36 1.26.42 2.43.07 1.25.07 1.65.07 4.85s0 3.6-.07 4.85c-.06 1.17-.24 1.96-.42 2.43-.23.6-.5 1.06-.95 1.5-.44.45-.9.72-1.5.95-.47.18-1.26.36-2.43.42-1.25.07-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.06-1.96-.24-2.43-.42-.6-.23-1.06-.5-1.5-.95-.45-.44-.72-.9-.95-1.5-.18-.47-.36-1.26-.42-2.43C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.06-1.17.24-1.96.42-2.43.23-.6.5-1.06.95-1.5.44-.45.9-.72 1.5-.95.47-.18 1.26-.36 2.43-.42C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.52 0-4.75.07-.95.04-1.47.2-1.81.34-.46.18-.78.39-1.12.73-.34.34-.55.66-.73 1.12-.14.34-.3.86-.34 1.81C3.18 8.48 3.18 8.85 3.18 12s0 3.52.07 4.75c.04.95.2 1.47.34 1.81.18.46.39.78.73 1.12.34.34.66.55 1.12.73.34.14.86.3 1.81.34 1.23.07 1.6.07 4.75.07s3.52 0 4.75-.07c.95-.04 1.47-.2 1.81-.34.46-.18.78-.39 1.12-.73.34-.34.55-.66.73-1.12.14-.34.3-.86.34-1.81.07-1.23.07-1.6.07-4.75s0-3.52-.07-4.75c-.04-.95-.2-1.47-.34-1.81-.18-.46-.39-.78-.73-1.12-.34-.34-.66-.55-1.12-.73-.34-.14-.86-.3-1.81-.34C15.52 4 15.15 4 12 4zm0 3.5a4.5 4.5 0 110 9 4.5 4.5 0 010-9zm0 1.8a2.7 2.7 0 100 5.4 2.7 2.7 0 000-5.4zm5.7-2.4a1.05 1.05 0 11-2.1 0 1.05 1.05 0 012.1 0z"/></svg>
+            </span>
+            <span class="social-name">انستغرام</span>
+            <span class="social-handle">@l7atta_officiel</span>
+            <span class="social-cta">تابع <span class="arrow">←</span></span>
+          </a>
+
+          <a class="social-card tk" href="https://www.tiktok.com/@l7atta_store?_r=1&_t=ZS-97ICU9WoWqW" target="_blank" rel="noopener noreferrer">
+            <div class="card-glow"></div>
+            <span class="social-icon">
+              <svg viewBox="0 0 24 24"><path d="M16.5 2h-3.1v13.6c0 1.4-1.13 2.55-2.55 2.55a2.55 2.55 0 01-2.55-2.55c0-1.4 1.14-2.55 2.55-2.55.27 0 .53.04.78.12v-3.2a5.7 5.7 0 00-.78-.05A5.75 5.75 0 005.1 15.6a5.75 5.75 0 005.75 5.75 5.75 5.75 0 005.75-5.75V8.62a7.6 7.6 0 004.4 1.4V6.9a4.5 4.5 0 01-4.5-4.5z"/></svg>
+            </span>
+            <span class="social-name">تيك توك</span>
+            <span class="social-handle">@l7atta_store</span>
+            <span class="social-cta">تابع <span class="arrow">←</span></span>
+          </a>
+
+          <a class="social-card fb" href="https://www.facebook.com/share/1GtSbSDdRE/" target="_blank" rel="noopener noreferrer">
+            <div class="card-glow"></div>
+            <span class="social-icon">
+              <svg viewBox="0 0 24 24"><path d="M13.5 21v-7.2h2.4l.46-2.8h-2.86V9.1c0-.77.21-1.3 1.32-1.3h1.4V5.3c-.24-.03-1.07-.1-2.04-.1-2.02 0-3.4 1.23-3.4 3.5v2.3H8v2.8h2.38V21h3.12z"/></svg>
+            </span>
+            <span class="social-name">فيسبوك</span>
+            <span class="social-handle">L7ATTA</span>
+            <span class="social-cta">تابع <span class="arrow">←</span></span>
+          </a>
+
+        </div>
+
+        <p class="footer-note">L7ATTA © 2026 — الموقع الرسمي جاي قريب. صبر شوية. 🇲🇦</p>
+      </div>
+    </section>
+
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
